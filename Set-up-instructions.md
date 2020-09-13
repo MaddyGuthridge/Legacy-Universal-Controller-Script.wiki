@@ -1,0 +1,11 @@
+1. Download the latest release and extract it to your scripts directory.
+
+2. Set the standard input to the script "Universal Controller" in FL Studio's MIDI settings. This should be the script that note events are sent through. Set any remaining inputs for your controller to the generic controller device.
+
+3. Open the script output and follow the prompts. If things don't work as expected, join the [Discord Server](https://discord.gg/6vpfJUF) and let me know. This script is still in beta so don't expect things to work perfectly. I'll still try my hardest to help fix issues though.
+
+# Important notes
+
+ - Master faders and knobs are required to be assigned before remaining faders and knobs. They cannot be assigned with a number as well.
+
+ - Not all control types are supported yet. If your controller has a control that isn't supported properly yet, let me know in the [Discord Server](https://discord.gg/6vpfJUF).
