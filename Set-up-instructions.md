@@ -2,7 +2,9 @@
 
 2. Set the standard input to the script "Universal Controller" in FL Studio's MIDI settings. This should be the script that note events are sent through. Set any remaining inputs for your controller to the generic controller device.
 
-3. Open the script output and follow the prompts. If things don't work as expected, join the [Discord Server](https://discord.gg/6vpfJUF) and let me know. This script is still in beta so don't expect things to work perfectly. I'll still try my hardest to help fix issues though.
+3. Open the script output (view > script output) and follow the prompts. If things don't work as expected, join the [Discord Server](https://discord.gg/6vpfJUF) and let me know. This script is still in beta so don't expect things to work perfectly. I'll still try my hardest to help fix issues though.
+
+4. If you want your controller to be automatically initialised, copy the output of autoinit.py from the console and save it under the folder instructed.
 
 # Important notes
 
