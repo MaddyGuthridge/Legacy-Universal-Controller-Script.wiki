@@ -1,1 +1,10 @@
-To-do
+As well as the global autoinit.py configuration, you can create configurations to attach to specific controllers, which allows you to use the script with multiple devices at once, and in the future will allow for deeper integrations with controllers, such as lighting control (although you'll have to program the specifics yourself).
+
+To create a controller-specific configuration, follow these steps:
+1. Make a copy of the `_template` folder in `> deviceconfig`. Rename it to match the name of your controllers. Note that this name cannot have spaces, punctuation, or leading numbers.
+2. Save your autoinit.py to this new folder. It should overwrite the template file.
+3. In the new folder, open config.py in your preferred text/code editor.
+4. Refer to the top of the script output, where a "Device ID" will be printed. Copy this (including the quotation marks), and paste it between the square brackets on the line marked SUPPORTED_DEVICE_IDS. If you want these device properties to apply to more than one of a similar device (eg a 25-key and a 49-key version of the same controller), the device IDs should be separated by commas. Save and close the file.
+5. In the `> deviceconfig` folder, open the file `devices.py` in your preferred editor.
+6. Add the name of your new folder (in "quotation marks") between the square brackets on the line marked `IMPORT_LIST`. Each entry should be separated by a comma. Save and close the file.
+7. Restart FL Studio, then open the `Script output` window. If it says "Device properties imported successfully", you successfully created a controller-specific configuration. If you see any other message (such as an error, or `Device properties loaded from global configuration`), then this didn't work and you should ask for help in the [Discord Server](https://discord.gg/6vpfJUF).
